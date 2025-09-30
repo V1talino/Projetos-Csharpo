@@ -1,0 +1,7 @@
+U:\PA\Aula - 29-09-2025\Projeto Média\obj\Debug\Projeto Média.csproj.AssemblyReference.cache
+U:\PA\Aula - 29-09-2025\Projeto Média\obj\Debug\Projeto Média.csproj.CoreCompileInputs.cache
+U:\PA\Aula - 29-09-2025\Projeto Média\bin\Debug\Projeto Média.exe.config
+U:\PA\Aula - 29-09-2025\Projeto Média\bin\Debug\Projeto Média.exe
+U:\PA\Aula - 29-09-2025\Projeto Média\bin\Debug\Projeto Média.pdb
+U:\PA\Aula - 29-09-2025\Projeto Média\obj\Debug\Projeto Média.exe
+U:\PA\Aula - 29-09-2025\Projeto Média\obj\Debug\Projeto Média.pdb

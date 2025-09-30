@@ -1,0 +1,7 @@
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\bin\Debug\Projeto Numero Maior.exe.config
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\bin\Debug\Projeto Numero Maior.exe
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\bin\Debug\Projeto Numero Maior.pdb
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\obj\Debug\Projeto Numero Maior.csproj.AssemblyReference.cache
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\obj\Debug\Projeto Numero Maior.csproj.CoreCompileInputs.cache
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\obj\Debug\Projeto Numero Maior.exe
+U:\PA\Aula - 29-09-2025\Projeto Numero Maior\obj\Debug\Projeto Numero Maior.pdb
